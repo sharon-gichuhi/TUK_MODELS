@@ -1,2 +1,2 @@
 # TUK_MODELS
-A student medelling registration platform for Techical University of Kenya
+A student modelling registration platform for Techical University of Kenya
