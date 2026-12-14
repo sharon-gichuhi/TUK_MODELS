@@ -1,0 +1,181 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F8F3EB;
+    color: #451526;
+}
+
+header {
+    background-color: #451526;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-family: Georgia, serif;
+}
+
+header span {
+    color: #C5A15D;
+}
+
+header p {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.container {
+    display: flex;
+    margin: 35px;
+    gap: 30px;
+}
+
+.welcome {
+    width: 45%;
+    min-height: 600px;
+    padding: 35px;
+    box-sizing: border-box;
+    color: white;
+
+    background:
+    linear-gradient(to top, #451526, transparent),
+    url("images/model-editorial.jpg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.welcome h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    margin: 10px 0;
+}
+
+.welcome p {
+    line-height: 1.6;
+}
+
+.small-title {
+    color: #C5A15D;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.welcome-bottom {
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.registration {
+    width: 55%;
+    padding: 20px;
+}
+
+.registration h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+.registration p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #D9C9C0;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 1px solid #C5A15D;
+}
+
+textarea {
+    resize: vertical;
+}
+
+#count {
+    text-align: right;
+    font-size: 11px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: #702D42;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #451526;
+}
+
+footer {
+    background-color: #451526;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#successMessage {
+    display: none;
+    padding: 40px 10px;
+}
+
+#successMessage h2 {
+    font-size: 35px;
+}
+
+#successMessage h3 {
+    color: #A77A37;
+    font-family: Georgia, serif;
+}
+
+#errorMessage {
+    color: darkred;
+}
+
+@media (max-width: 750px) {
+    .container {
+        flex-direction: column;
+        margin: 15px;
+    }
+
+    .welcome, .registration {
+        width: 100%;
+    }
+
+    .welcome {
+        min-height: 400px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    header p {
+        font-size: 9px;
+    }
+}

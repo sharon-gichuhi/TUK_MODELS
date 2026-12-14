@@ -1,0 +1,10 @@
+<?php
+
+$conn = mysqli_connect(
+    "your_hostname",
+    "your_username",
+    "your_password",
+    "your_database"
+);
+
+?>
